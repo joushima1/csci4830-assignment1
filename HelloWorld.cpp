@@ -1,4 +1,5 @@
 // Simple C++ program to display "Hello World"
+// Author: Jai Pope <jaipope@unomaha.edu>
 // Header file for input output functions
 #include <iostream>
 
